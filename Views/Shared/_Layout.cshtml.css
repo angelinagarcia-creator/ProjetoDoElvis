@@ -1,0 +1,130 @@
+﻿/* ==========================
+   Global
+========================== */
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    margin-bottom: 60px; /* espaço para footer */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fdf6e3; /* bege claro */
+}
+
+/* ==========================
+   Navbar
+========================== */
+.navbar {
+    background-color: #f8d7da; /* rosa suave */
+    border-bottom: 1px solid #e5e5e5;
+}
+
+a.navbar-brand {
+    white-space: normal;
+    text-align: center;
+    word-break: break-all;
+    font-weight: 600;
+    color: #b02a37; /* rosa escuro */
+}
+
+.navbar-nav .nav-link {
+    color: #b02a37;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #80212a;
+}
+
+/* ==========================
+   Buttons
+========================== */
+.btn-primary {
+    color: #fff;
+    background-color: #b02a37; /* rosa escuro */
+    border-color: #80212a;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #80212a;
+    border-color: #601c21;
+}
+
+button:focus, .btn:focus, .btn-link.nav-link:focus, 
+.form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem #fdf6e3, 0 0 0 0.25rem #b02a37;
+}
+
+/* ==========================
+   Forms
+========================== */
+form {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+form input, form select {
+    margin-bottom: 10px;
+    border-radius: 0.3rem;
+}
+
+/* ==========================
+   Cards / Dashboard
+========================== */
+.card, .dashboard-card {
+    background: #fdf6e3; /* bege */
+    border: 1px solid #f8d7da; /* rosa suave */
+    border-radius: 0.5rem;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 .125rem .25rem rgba(0,0,0,.05);
+}
+
+/* ==========================
+   Footer
+========================== */
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    line-height: 60px;
+    background-color: #f8d7da; /* rosa suave */
+    border-top: 1px solid #e5e5e5;
+    text-align: center;
+    color: #80212a;
+}
+
+/* ==========================
+   Links
+========================== */
+a {
+    color: #b02a37;
+}
+
+a:hover {
+    color: #80212a;
+}
+
+/* ==========================
+   Responsive & Focus
+========================== */
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+}
+
+.btn:focus, .form-control:focus {
+    outline: none;
+}

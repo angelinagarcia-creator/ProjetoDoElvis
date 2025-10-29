@@ -1,0 +1,8 @@
+C:\Users\426081624\Documents\ProjetoElvis\obj\Debug\net8.0\ProjetoElvis.csproj.AssemblyReference.cache
+C:\Users\426081624\Documents\ProjetoElvis\obj\Debug\net8.0\ProjetoElvis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\426081624\Documents\ProjetoElvis\obj\Debug\net8.0\ProjetoElvis.AssemblyInfoInputs.cache
+C:\Users\426081624\Documents\ProjetoElvis\obj\Debug\net8.0\ProjetoElvis.AssemblyInfo.cs
+C:\Users\426081624\Documents\ProjetoElvis\obj\Debug\net8.0\ProjetoElvis.csproj.CoreCompileInputs.cache
+C:\Users\426081624\Documents\ProjetoElvis\obj\Debug\net8.0\ProjetoElvis.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\426081624\Documents\ProjetoElvis\obj\Debug\net8.0\ProjetoElvis.RazorAssemblyInfo.cache
+C:\Users\426081624\Documents\ProjetoElvis\obj\Debug\net8.0\ProjetoElvis.RazorAssemblyInfo.cs
